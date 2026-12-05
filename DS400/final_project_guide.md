@@ -17,9 +17,7 @@ Download this file and add it to your DS400 Repository, then edit right in the g
 What do you want to find out? Phrase it as a question. Mention the place and time period if they are relevant.
  
 <!-- Write your answer below this line -->
- (I don't fully know yet)
- Does the amount of Home Runs a batter hits contributes more to a winning game compared to Singles/Doubles/Triples?
- Are sacrifice bunts or sacrifice flies better to do when both force the batter to get an out?
+
 How often are Steals successful in advancing to the next base from each position? (1 -> 2, 2 -> 3, 3 -> H)
 
  
@@ -32,7 +30,8 @@ List each dataset and where it comes from (agency, website, link). Note the form
  
 <!-- Write your answer below this line -->
  
- 
+ RetroSheet - 2025 Play-by-Play
+ https://www.retrosheet.org/downloads/plays/2025plays.zip (Comes as a .csv)
  
  
  
@@ -54,11 +53,11 @@ What methods will you actually run? For example, bayesian logistic regression, n
  
 Give the link below. Add a sentence or two on why each source is relevant to your project.
  
-1. 
+1. https://scholarcommons.sc.edu/senior_theses/602/. The original poster made their own Linear Regression models on the success rate of stealing bases, as well as having an entire thesis beforehand.
  
-2. 
+2. https://books.google.com/books?hl=en&lr=&id=rwVXhm-gPHwC&oi=fnd&pg=PA48&dq=baseball+steal+base&ots=RgpkLPoJdE&sig=qrqlJCIyFAye81ZFczhhUKeJVIU#v=onepage&q=baseball%20steal%20base&f=false. An entire book. It reviews multiple things about baseball, along with going further into stealing bases in general.
  
-3. 
+3. https://www.tandfonline.com/doi/abs/10.1080/02640410701287255. Direct steal success and failure rates, even without full access.
  
 4. 
  
