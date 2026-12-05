@@ -72,11 +72,3 @@ Now, there are multiple things that can be inferred here:
 - Almost zero steal attempts are made in extra innings (inning \> 9)
 
 - Second Base is the most stolen, while Home Base is the least stolen.
-
-For specific results:
-
-```{r}
-sbase2 <- as.data.frame(baseball[, "sb2" != 0, drop = FALSE])
-caughts2 <- as.data.frame(baseball[, "cs2" != 0, drop = FALSE])
-sbase2/caughts2
-```
